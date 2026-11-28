@@ -1,6 +1,5 @@
-pandas
-numpy
-scikit-learn
-joblib
-matplotlib
-seaborn
+streamlit>=1.55,<2
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+altair>=5.3

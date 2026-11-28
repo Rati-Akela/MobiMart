@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "sales_rows": 547500,
+  "units_sold": 4498049,
+  "revenue": 97244245351,
+  "models": {
+    "7-Day Baseline": {
+      "MAE": 0.6423,
+      "RMSE": 0.8903
+    },
+    "28-Day Baseline": {
+      "MAE": 0.6204,
+      "RMSE": 0.8478
+    },
+    "Random Forest": {
+      "MAE": 0.6135,
+      "RMSE": 0.8406
+    },
+    "Hist. Gradient Boosting": {
+      "MAE": 0.6204,
+      "RMSE": 0.8417
+    }
+  },
+  "required_inventory": 657771,
+  "current_inventory": 656329,
+  "excess_inventory": 48349,
+  "shortage_inventory": 49791,
+  "transfer_quantity": 39359,
+  "transfer_recommendations": 1003,
+  "eol_markdown_units": 1041,
+  "eol_markdown_recommendations": 38,
+  "eol_capital_at_risk": 21651139
+}
