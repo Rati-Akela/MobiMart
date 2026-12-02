@@ -3,8 +3,7 @@
 [![CI](https://github.com/Rati-Akela/MobiMart/actions/workflows/ci.yml/badge.svg)](https://github.com/Rati-Akela/MobiMart/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 
-**Live demo:** _add your Streamlit link here after deploying_
-
+**Live demo:** https://mobimart.streamlit.app/
 MobiMart is a simulated 25-store mobile-phone retail chain with 60 models across four price segments. The project forecasts store-level demand, turns the forecast into an inventory plan, moves surplus stock between stores before buying anything new, and flags old models that need markdowns once a successor launches. Everything is explorable in an interactive dashboard.
 
 | Overview | Inventory plan |
